@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="img/linee.gif" width="100%"/>
+<img src="img/Barrier.gif" width="100%"/>
 
 <!--
   Typing SVG header — auto-animates through a few lines.
@@ -28,21 +28,21 @@
     <td align="center" width="140">
       <a href="https://combinah.itch.io/monera">
         <!-- 👉 Monera gif goes here -->
-        <img src="img/monera.gif" width="100" height="100"/>
+        <img src="img/Monera.gif" width="100" height="100"/>
         <br><sub><b>Monera</b></sub>
       </a>
     </td>
     <td align="center" width="140">
       <a href="https://github.com/Kmilo1992/interpoli">
         <!-- 👉 Interpoli logo/gif goes here -->
-        <img src="img/logo.png" width="100" height="100"/>
+        <img src="img/Interpoli.png" width="100" height="100"/>
         <br><sub><b>Interpoli</b></sub>
       </a>
     </td>
     <td align="center" width="140">
       <a href="https://github.com/Nicormu/Ephemeral">
         <!-- 👉 Ephemeral gif goes here -->
-        <img src="img/ephemeral.png" width="100" height="100"/>
+        <img src="img/Ephemeral.png" width="100" height="100"/>
         <br><sub><b>Ephemeral</b></sub>
       </a>
     </td>
@@ -73,12 +73,12 @@
 <br>
 
 <!-- 👉 Master Chief gif floats left, Isaac floats right, framing the paragraph -->
-<img src="img/masterchief.gif" width="110" align="left"/>
-<img src="img/isaac.gif" width="110" align="right"/>
+<img src="img/Masterchief.png" width="110" align="left"/>
+<img src="img/Isaac.gif" width="110" align="right"/>
 
 <div align="center">
 
-I am Nicolás, a developer passionate about <strong>game development, software engineering, and emerging technologies</strong>. I co-created <strong><a href="https://combinah.itch.io/monera">Monera</a></strong> for the international game jam <strong><a href="https://itch.io/jam/ember">Ember</a></strong>, where our game placed <strong>Top 3 in theming</strong>. I also participated in <strong>HackClub Campfire Bogotá 2026</strong>, where I placed <strong>3rd</strong>. I'm currently building <strong>Ephemeral</strong> and continuing to grow my skills in <strong>Unity and C#</strong>. I'm constantly exploring new technologies and building projects that push what I can create.
+I am Nicolás, a developer passionate about <strong>game development, software engineering, and emerging technologies</strong>. I co-created <strong><a href="https://combinah.itch.io/monera">Monera</a></strong> for the international game jam <strong><a href="https://itch.io/jam/ember">Ember</a></strong>, where our game placed <strong>Top 3 in theming</strong>. I also participated in <strong>HackClub Campfire Bogotá 2026</strong>, where I placed <strong>3rd</strong>. I'm currently building <strong>Ephemeral</strong> and continuing to grow my skills in <strong>Unity and C#</strong>. I'm constantly exploring new technologies and building projects that push the limits of what I can create.
 
 </div>
 
@@ -87,7 +87,7 @@ I am Nicolás, a developer passionate about <strong>game development, software e
 
 <!-- 👉 Capybara gif slot -->
 <div align="center">
-<img src="img/capybara.gif" width="140"/>
+<img src="img/Capybara.gif" width="140"/>
 </div>
 
 <br>
@@ -106,9 +106,9 @@ I am Nicolás, a developer passionate about <strong>game development, software e
 
 <div align="center">
 
-<img src="img/furret.gif" width="100" height="100"/>
+<img src="img/Furret.gif" width="100" height="100"/>
 <h6>Nicolás Rojas Muñoz<br>Bogotá, Colombia · 2026</h6>
 
-<img src="img/linee.gif" width="100%"/>
+<img src="img/Barrier.gif" width="100%"/>
 
 </div>
