@@ -36,7 +36,7 @@
       </a>
     </td>
     <td align="center" width="140">
-      <a href="https://github.com/Nicormu/Ephemeral">
+      <a href="https://nicormu.itch.io/ephemeral">
         <img src="img/Ephemeral.png" width="100" height="100"/>
       </a>
     </td>
