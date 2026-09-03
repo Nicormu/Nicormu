@@ -27,23 +27,17 @@
   <tr>
     <td align="center" width="140">
       <a href="https://combinah.itch.io/monera">
-        <!-- 👉 Monera gif goes here -->
         <img src="img/Monera.gif" width="100" height="100"/>
-        <br><sub><b>Monera</b></sub>
       </a>
     </td>
     <td align="center" width="140">
       <a href="https://github.com/Kmilo1992/interpoli">
-        <!-- 👉 Interpoli logo/gif goes here -->
         <img src="img/Interpoli.png" width="100" height="100"/>
-        <br><sub><b>Interpoli</b></sub>
       </a>
     </td>
     <td align="center" width="140">
       <a href="https://github.com/Nicormu/Ephemeral">
-        <!-- 👉 Ephemeral gif goes here -->
         <img src="img/Ephemeral.png" width="100" height="100"/>
-        <br><sub><b>Ephemeral</b></sub>
       </a>
     </td>
     <!-- 👉 add more <td> blocks here as you ship new projects -->
