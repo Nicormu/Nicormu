@@ -53,7 +53,7 @@
 <tr>
 <td>
 
-- 🔭 I'm currently building **[Where Did My Tickets Go?](where-did-my-tickets-go)**
+- 🔭 I'm currently building **[Where Did My Tickets Go?](https://github.com/Nicormu/Where-Did-My-Tickets-Go)**
 - 🌱 I'm currently learning **Unity** and **C#**, focused on game development
 - 🤖 I'm diving into **AI** — exploring how machine learning and generative tools are reshaping how games (and software in general) get built
 - 💬 I have written code in **C#, Unity, and Python**!
